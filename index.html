@@ -79,6 +79,15 @@
 
     /* thumbnails */
     .project-thumb{width:100%;height:160px;object-fit:cover;border-radius:10px;margin-bottom:12px;border:1px solid rgba(255,255,255,0.03);display:block}
+    .project-thumb.thumb-top{object-position:top left;background:#fff}
+    .project-thumb.thumb-contain{object-fit:contain;background:#0d1324}
+
+    /* responsive project grid */
+    @media (max-width:1000px){ .projects-grid{grid-template-columns:repeat(2,1fr) !important} }
+    @media (max-width:640px){
+      .projects-grid,.grid-2{grid-template-columns:1fr !important}
+      .projects-toolbar .filter-btn{flex:1 1 auto;text-align:center}
+    }
 
     footer{font-size:13px;color:var(--muted);text-align:center;padding:24px 8px;margin-top:28px;border-top:1px solid rgba(255,255,255,.02)}
     .contact-card a{color:#9ad0ff}
@@ -120,7 +129,7 @@
 
           <div style="margin-top:14px;color:var(--muted)">Find me at:
             <a href="https://www.linkedin.com/in/raghav-varma" target="_blank" rel="noopener noreferrer" style="margin-left:8px;color:var(--text)">LinkedIn</a>
-            <a href="https://github.com/Raghavendra-varma-0909" target="_blank" rel="noopener noreferrer" style="margin-left:8px;color:var(--text)">GitHub</a>
+            <a href="https://github.com/Raghavendra-Varma-01" target="_blank" rel="noopener noreferrer" style="margin-left:8px;color:var(--text)">GitHub</a>
           </div>
         </div>
 
@@ -199,9 +208,10 @@
         <button class="filter-btn" data-filter="machine-learning">Machine Learning</button>
         <button class="filter-btn" data-filter="data-science">Data Science</button>
         <button class="filter-btn" data-filter="web-development">Web Development</button>
+        <button class="filter-btn" data-filter="bi-visualization">Business Intelligence &amp; Data Visualization</button>
       </div>
 
-      <div class="grid-2" style="grid-template-columns:repeat(3,1fr);gap:18px">
+      <div class="grid-2 projects-grid" style="grid-template-columns:repeat(3,1fr);gap:18px">
         <!-- ═══ NEW: AIRE — Flagship ML Project (first card) ═══ -->
         <article class="card project-card" data-category="machine-learning">
           <img class="project-thumb" src="aire.png" alt="AIRE thumbnail">
@@ -246,22 +256,9 @@
           <div class="card-meta">Streamlit · NLP · Sentiment Analysis</div>
           <p>Streamlit-based emotional-tracking & journaling assistant with sentiment scoring and reflection prompts.</p>
           <p style="margin-top:10px">
-            <a href="https://github.com/Raghavendra-varma-0909/Mental-Resilience-Simulator" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            <a href="https://github.com/Raghavendra-Varma-01/Mental-Resilience-Simulator" target="_blank" rel="noopener noreferrer">GitHub →</a>
             &nbsp;·&nbsp;
             <a href="https://mentalsimulator.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo →</a>
-          </p>
-        </article>
-
-        <!-- AI Culture -->
-        <article class="card project-card" data-category="data-science">
-          <img class="project-thumb" src="ai_culture.png" alt="AI Cultural thumbnail">
-          <h3>AI-Based Cultural Preservation Prototype</h3>
-          <div class="card-meta">NLP · Audio Transcription · Image Gen</div>
-          <p>Prototype for transcribing and summarizing traditional oral stories, building searchable archives and visual records.</p>
-          <p style="margin-top:10px">
-            <a href="https://github.com/Raghavendra-varma-0909/AI-based_cultural_preservation_prototype" target="_blank" rel="noopener noreferrer">GitHub →</a>
-            &nbsp;·&nbsp;
-            <a href="https://aiculturepreservation.streamlit.app/" target="_blank" rel="noopener noreferrer">Live Demo →</a>
           </p>
         </article>
 
@@ -271,7 +268,7 @@
           <h3>Retail Store Sales Dashboard</h3>
           <div class="card-meta">Data Visualization · BI Analytics</div>
           <p>Interactive dashboard for retail KPIs, revenue trends and store performance.</p>
-          <p style="margin-top:10px"><a href="https://github.com/Raghavendra-varma-0909/RetailStoreSalesDashboard" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
+          <p style="margin-top:10px"><a href="https://github.com/Raghavendra-Varma-01/RetailStoreSalesDashboard" target="_blank" rel="noopener noreferrer">GitHub →</a></p>
         </article>
 
         <!-- URL shortener with url.png thumb -->
@@ -281,7 +278,220 @@
           <div class="card-meta">Flask · Redis · REST API</div>
           <p>Minimal URL shortener with redirect tracking and analytics dashboard.</p>
           <p style="margin-top:10px">
-            <a href="https://github.com/Raghavendra-varma-0909/Url-Shortner" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            <a href="https://github.com/Raghavendra-Varma-01/Url-Shortner" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <!-- ═══ ADDED PROJECTS (verified from GitHub repos / Tableau Public) ═══ -->
+
+        <!-- Machine Learning -->
+        <article class="card project-card" data-category="machine-learning">
+          <img class="project-thumb thumb-contain" src="assets/projects/synapsense-emblem.png" alt="SYNAPSENSE project emblem" loading="lazy">
+          <h3>SYNAPSENSE – Behavioural Intelligence from Visual Cues</h3>
+          <div class="card-meta">MobileNetV3 · BiLSTM + Attention · MediaPipe · Python</div>
+          <p>Research prototype that estimates four DAiSEE-labelled behavioural states (boredom, engagement, confusion, frustration) from sampled video frames using a temporal-attention BiLSTM, with a browser interface and Python inference service.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/SYNAPSENSE" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="machine-learning">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="OncoInsight AI – screenshot pending" loading="lazy">
+          <h3>OncoInsight AI</h3>
+          <div class="card-meta">Gemini · LangGraph · FastAPI · React + Vite</div>
+          <p>Generative AI clinical decision support app for oncology patient review: retrieves patient records, generates a Gemini-powered analysis as structured JSON, and exports a PDF report.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/OncoInsight-AI" target="_blank" rel="noopener noreferrer">GitHub →</a>
+            &nbsp;·&nbsp;
+            <a href="https://cancer-project-delta.vercel.app" target="_blank" rel="noopener noreferrer">Live Demo →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="machine-learning">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="AI Financial Health Analyzer – screenshot pending" loading="lazy">
+          <h3>AI Financial Health Analyzer</h3>
+          <div class="card-meta">FastAPI · OpenAI · SQLAlchemy · React · Recharts</div>
+          <p>Financial health assessment tool with a FastAPI backend for data upload, analysis and LLM-generated insights, and a React + Tailwind dashboard frontend.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/AI-Financial-Health-Analyzer" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="machine-learning">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="AI Agent – screenshot pending" loading="lazy">
+          <h3>AI Agent – Competitive Market Analysis</h3>
+          <div class="card-meta">Streamlit · OpenAI · Pandas · Plotly</div>
+          <p>AI-powered competitive market analysis tool: enter competitor data (market share and SWOT) and visualize the market share distribution.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Ai-agent" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="machine-learning">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="House Price Prediction – screenshot pending" loading="lazy">
+          <h3>House Price Prediction</h3>
+          <div class="card-meta">Python · Scikit-learn · Pandas · NumPy</div>
+          <p>Simple linear regression model predicting house prices from bedrooms and square footage, evaluated with MSE and R².</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Predicting_House_Prices_Using_Linear_Regression" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <!-- Data Science -->
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/retail-customer-behavior-income-by-education.png" alt="Retail Customer Behavior Analysis – SQL income summary by education" loading="lazy">
+          <h3>Retail Customer Behavior Analysis</h3>
+          <div class="card-meta">Python · MySQL · Excel · Power BI</div>
+          <p>Exploratory analysis of customer demographics, product spending, purchase channels and marketing campaign responses, including data-quality checks.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/retail-customer-behavior-analysis" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Sales Analysis – screenshot pending" loading="lazy">
+          <h3>AAL Sales Analysis</h3>
+          <div class="card-meta">Python · Pandas · Matplotlib · Seaborn</div>
+          <p>Analysis of AAL's US clothing sales over three months: monthly trends, state-wise performance, customer groups and time-based patterns.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Python-Business-Analytics/tree/main/Project-1-AAL-Sales-Analysis" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Marketing Campaign Analysis – screenshot pending" loading="lazy">
+          <h3>Marketing Campaign Analysis</h3>
+          <div class="card-meta">Python · Pandas · EDA · Seaborn</div>
+          <p>Customer data analysis of purchasing behaviour, product spending, web/store/catalog channels and campaign response rates.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Python-Business-Analytics/tree/main/Project-2-Marketing-Campaign-Analysis" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Customer Order Analysis – screenshot pending" loading="lazy">
+          <h3>Analyzing Customer Orders Using Python</h3>
+          <div class="card-meta">Python · Data Structures · Jupyter</div>
+          <p>Analyzes an e-commerce customer-order dataset with Python lists, dictionaries and sets to classify customers by spending and summarize category revenue.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Python-Data-Analysis-and-Development/tree/main/Project-1-Customer-Order-Analysis" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Python Adventure Game – screenshot pending" loading="lazy">
+          <h3>Python Adventure Game</h3>
+          <div class="card-meta">Python · Functions · CLI</div>
+          <p>Interactive text-based command-line adventure game where the player explores a dark forest or mysterious cave in search of treasure, with replay support.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Python-Data-Analysis-and-Development/tree/main/Project-2-Python-Adventure" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Air Cargo Analysis – screenshot pending" loading="lazy">
+          <h3>Air Cargo Analysis</h3>
+          <div class="card-meta">SQL · Joins · Aggregations</div>
+          <p>SQL analysis of airline customers, passengers, tickets and routes to identify regular customers, busy routes and revenue by travel class.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/SQL-Data-Analytics-Projects/tree/main/Project-1-Air-Cargo-Analysis" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Employee Performance Mapping – screenshot pending" loading="lazy">
+          <h3>Employee Performance Mapping</h3>
+          <div class="card-meta">SQL · Window Functions · Views · Stored Procedures</div>
+          <p>SQL analysis of employee records, performance ratings, salaries and job profiles to support HR reporting and bonus calculation.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/SQL-Data-Analytics-Projects/tree/main/Project-2-Employee-Performance-Mapping" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="AWS Glue ETL – screenshot pending" loading="lazy">
+          <h3>Retail Data Management using AWS Glue ETL Pipeline</h3>
+          <div class="card-meta">AWS Glue · Amazon S3 · Glue Data Catalog · IAM</div>
+          <p>Serverless ETL pipeline that crawls retail datasets in S3, joins product and transaction data in Glue Studio, and writes transformed output back to S3.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/WS-Glue-ETL-Data-Engineering/tree/main/Project-1-Retail-Data-Management-AWS-Glue" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="BCG GenAI Financial Chatbot – screenshot pending" loading="lazy">
+          <h3>BCG GenAI – Financial Chatbot</h3>
+          <div class="card-meta">Python · Pandas · Rule-based Chatbot</div>
+          <p>BCG GenAI job simulation: chatbot that answers queries using financial data from 10-K/10-Q reports (Apple, Microsoft, Tesla), including revenue growth and profit margins.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/GenAI-Project" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="data-science">
+          <img class="project-thumb thumb-top" src="assets/projects/restaurant-tips-dashboard.png" alt="Restaurant Tips Prediction dashboard in Excel" loading="lazy">
+          <h3>Predicting Restaurant Tips</h3>
+          <div class="card-meta">Excel · Correlation · Multiple Linear Regression</div>
+          <p>Analyzes restaurant tipping patterns by gender, day and meal time, and builds a multiple regression model in Excel to predict tip amounts.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Business-Analytics-Excel-Projects/tree/main/Project-2-Restaurant-Tips-Prediction" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <!-- Business Intelligence & Data Visualization -->
+        <article class="card project-card" data-category="bi-visualization">
+          <img class="project-thumb thumb-top" src="assets/projects/ecommerce-sales-dashboard.png" alt="E-Commerce Sales Dashboard in Excel" loading="lazy">
+          <h3>E-Commerce Sales Dashboard</h3>
+          <div class="card-meta">Excel · Pivot Tables · Interactive Charts</div>
+          <p>Interactive Excel dashboard analyzing month-wise sales and profit, region-wise sales, and product categories with dynamic charts.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Business-Analytics-Excel-Projects/tree/main/Project-1-E-Commerce-Sales-Dashboard" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="bi-visualization">
+          <img class="project-thumb" src="assets/projects/placeholder.svg" alt="Retail Online Data Visualization – screenshot pending" loading="lazy">
+          <h3>Retail Online Data Visualization</h3>
+          <div class="card-meta">Power BI · Tata iQ Virtual Experience</div>
+          <p>Power BI visualizations of an online retail dataset, framing CEO/CMO business questions and communicating revenue and demographic insights.</p>
+          <p style="margin-top:10px">
+            <a href="https://github.com/Raghavendra-Varma-01/Retail_Online_Data_Visualization" target="_blank" rel="noopener noreferrer">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="bi-visualization">
+          <img class="project-thumb thumb-top" src="assets/projects/tableau-healthcare-readmission.png" alt="Healthcare readmission interactive Tableau dashboard" loading="lazy">
+          <h3>Healthcare Patient Readmission Analysis</h3>
+          <div class="card-meta">Tableau Public · Healthcare Analytics</div>
+          <p>Interactive Tableau dashboard comparing readmission groups (&lt;30, &gt;30, NO) by diagnoses, emergency visits, medications, procedures, time in hospital and age bucket.</p>
+          <p style="margin-top:10px">
+            <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/Interactivedashboard_17942346922170/Interactivedashboard" target="_blank" rel="noopener noreferrer">Interactive Dashboard →</a><br>
+            <span class="small-muted">Views:
+              <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/Healthcaremetricsbyreadmission/Healthcaremetricsbyreadmission" target="_blank" rel="noopener noreferrer">Healthcare Metrics</a> ·
+              <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/Agebucketanalysis/Agebucketanalysis" target="_blank" rel="noopener noreferrer">Age Bucket</a> ·
+              <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/ReadmissionAnalysisbyDiagnosesandEmergencyVisits/ReadmissionAnalysisbyDiagnosesandEmergencyVisits" target="_blank" rel="noopener noreferrer">Diagnoses &amp; Emergency</a> ·
+              <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/Bubblechart_17942339539110/Bubblechart" target="_blank" rel="noopener noreferrer">Bubble Chart</a>
+            </span>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="bi-visualization">
+          <img class="project-thumb thumb-top" src="assets/projects/tableau-region-sales-comparison.png" alt="Region Sales Comparison Tableau dashboard" loading="lazy">
+          <h3>Region Sales Comparison Dashboard</h3>
+          <div class="card-meta">Tableau Public · Parameters · Sales KPIs</div>
+          <p>Tableau dashboard comparing a primary and secondary region on total sales, total orders and average sales per order.</p>
+          <p style="margin-top:10px">
+            <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/REGIONSALESCOMPARISONDASHBOARD/RegionSalesComparisonDashboard" target="_blank" rel="noopener noreferrer">Tableau Public →</a>
+          </p>
+        </article>
+
+        <article class="card project-card" data-category="bi-visualization">
+          <img class="project-thumb thumb-top" src="assets/projects/tableau-chicago-crime.png" alt="Chicago Crime Analysis Tableau dashboard – crime types" loading="lazy">
+          <h3>Chicago Crime Analysis Dashboard</h3>
+          <div class="card-meta">Tableau Public · Crime Analytics</div>
+          <p>Tableau dashboard analyzing Chicago crime records, including crime counts by primary crime type.</p>
+          <p style="margin-top:10px">
+            <a href="https://public.tableau.com/app/profile/aketi.raghavendra.varma/viz/Chicago_Crime_Analysis_Dashboard_17865451140010/CrimeTypes" target="_blank" rel="noopener noreferrer">Tableau Public →</a>
           </p>
         </article>
       </div>
@@ -368,7 +578,7 @@
           <li>Phone: +91 9121811030</li>
           <li>Email: <a href="mailto:aketiraghavendravarma@gmail.com" rel="noopener noreferrer">aketiraghavendravarma@gmail.com</a></li>
           <li>LinkedIn: <a href="https://www.linkedin.com/in/raghav-varma" target="_blank" rel="noopener noreferrer">linkedin.com/in/raghav-varma</a></li>
-          <li>GitHub: <a href="https://github.com/Raghavendra-varma-0909" target="_blank" rel="noopener noreferrer">github.com/Raghavendra-varma-0909</a></li>
+          <li>GitHub: <a href="https://github.com/Raghavendra-Varma-01" target="_blank" rel="noopener noreferrer">github.com/Raghavendra-Varma-01</a></li>
         </ul>
       </div>
     </section>
